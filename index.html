@@ -1,0 +1,1556 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陳冠宇 博士 | AI 智慧農業與科技顧問品牌官網</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#0077C8',         // ITRI Blue - Primary
+                            purple: '#FF9D00',       // ITRI Orange - Highlight
+                            mint: '#60B388',         // ITRI Green - Accent
+                            primary: '#0077C8',      // ITRI Blue
+                            secondary: '#2E3A46',    // Deep Blue Gray
+                            accent: '#60B388',       // ITRI Green
+                            highlight: '#FF9D00',   // ITRI Orange
+                            slate: '#6B7C93',        // Slate Gray
+                            light: '#F2F4F7',        // Light Gray
+                            skyblue: '#E6F4FF',      // Sky Blue
+                            softyellow: '#FFF5CC',   // Soft Yellow
+                            lavender: '#E0DEFF',     // Lavender
+                            softcoral: '#FFE6E1'     // Soft Coral
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'Poppins', 'system-ui', '-apple-system', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Core Animations -->
+    <style>
+        body {
+            font-family: 'Inter', 'Poppins', sans-serif;
+            background-color: #ffffff;
+            color: #1e293b;
+            overflow-x: hidden;
+        }
+        
+        /* Premium Background Grid & Glows */
+        .tech-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+        }
+
+        .bg-glow-blue {
+            filter: blur(120px);
+            background: radial-gradient(circle, rgba(0,119,200,0.08) 0%, rgba(255,255,255,0) 70%);
+        }
+
+        .bg-glow-purple {
+            filter: blur(120px);
+            background: radial-gradient(circle, rgba(255,157,0,0.08) 0%, rgba(255,255,255,0) 70%);
+        }
+
+        /* Glassmorphism Classes */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(241, 245, 249, 0.8);
+            box-shadow: 0 10px 30px -10px rgba(148, 163, 184, 0.12);
+        }
+
+        .glass-card-dark {
+            background: rgba(15, 23, 42, 0.03);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(15, 23, 42, 0.05);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+
+        /* Blinking Cursor for Typewriter */
+        .cursor {
+            display: inline-block;
+            width: 3px;
+            background-color: #0077C8;
+            animation: blink 1s infinite;
+            margin-left: 2px;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        /* Smooth Reveal Base styles */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="tech-grid relative min-h-screen selection:bg-brand-blue/10 selection:text-brand-blue">
+
+    <!-- Fixed Glowing Background Decors -->
+    <div class="absolute top-0 left-1/4 w-[500px] h-[500px] bg-glow-blue pointer-events-none -z-10"></div>
+    <div class="absolute top-1/3 right-1/4 w-[600px] h-[600px] bg-glow-purple pointer-events-none -z-10"></div>
+    <div class="absolute bottom-1/4 left-1/3 w-[500px] h-[500px] bg-glow-blue pointer-events-none -z-10"></div>
+
+    <!-- Premium Header & Navigation -->
+    <header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-6">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <nav class="glass-card rounded-2xl px-6 py-4 flex items-center justify-between transition-all duration-300 border border-slate-200/50">
+                <a href="#home" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#00E5FF] to-[#7C3AED] flex items-center justify-center text-white font-bold text-lg shadow-md group-hover:scale-105 transition-transform duration-300">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <div>
+                        <span class="text-base font-bold text-slate-900 tracking-tight block leading-none">陳冠宇 博士</span>
+                        <span class="text-[10px] text-brand-blue tracking-wider uppercase font-medium mt-1 block">AI 智慧農業科技顧問</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="nav-link text-sm font-medium text-slate-600 hover:text-brand-blue transition-colors">品牌定位</a>
+                    <a href="#expertise" class="nav-link text-sm font-medium text-slate-600 hover:text-brand-blue transition-colors">核心技術</a>
+                    <a href="#services" class="nav-link text-sm font-medium text-slate-600 hover:text-brand-blue transition-colors">顧問服務</a>
+                    <a href="#cases" class="nav-link text-sm font-medium text-slate-600 hover:text-brand-blue transition-colors">落地實績</a>
+                    <a href="#blog" class="nav-link text-sm font-medium text-slate-600 hover:text-brand-blue transition-colors">洞察專欄</a>
+                </div>
+
+                <!-- Right CTA -->
+                <div class="hidden lg:flex items-center space-x-4">
+                    <a href="https://calendar.app.google/KuiFQdrkGVKqUZAi9" target="_blank" class="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-brand-blue text-white text-xs font-semibold tracking-wide shadow-sm hover:shadow-lg hover:shadow-brand-blue/20 transition-all duration-300 flex items-center gap-2">
+                        <span>預約諮詢</span>
+                        <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-slate-700 hover:text-brand-blue focus:outline-none p-2 rounded-lg hover:bg-slate-100 transition-colors">
+                    <i class="fa-solid fa-bars-staggered text-xl"></i>
+                </button>
+            </nav>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full px-6 mt-2 z-50">
+            <div class="glass-card rounded-2xl p-6 shadow-xl border border-slate-200/80 flex flex-col space-y-4">
+                <a href="#about" class="mobile-nav-link text-base font-semibold text-slate-700 hover:text-brand-blue py-2 border-b border-slate-100">品牌定位</a>
+                <a href="#expertise" class="mobile-nav-link text-base font-semibold text-slate-700 hover:text-brand-blue py-2 border-b border-slate-100">核心技術</a>
+                <a href="#services" class="mobile-nav-link text-base font-semibold text-slate-700 hover:text-brand-blue py-2 border-b border-slate-100">顧問服務</a>
+                <a href="#cases" class="mobile-nav-link text-base font-semibold text-slate-700 hover:text-brand-blue py-2 border-b border-slate-100">落地實績</a>
+                <a href="#blog" class="mobile-nav-link text-base font-semibold text-slate-700 hover:text-brand-blue py-2 border-b border-slate-100">洞察專欄</a>
+                <a href="https://calendar.app.google/KuiFQdrkGVKqUZAi9" target="_blank" class="w-full py-3 rounded-xl bg-brand-blue hover:bg-brand-purple text-white text-center font-semibold text-sm transition-all duration-300">
+                    立即預約 AI 顧問諮詢
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 100vh Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center pt-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center relative z-10">
+            
+            <!-- Left Narrative Column -->
+            <div class="lg:col-span-7 flex flex-col justify-center space-y-8 text-left">
+                <!-- Status Pill -->
+                <div class="inline-flex items-center space-x-2 bg-slate-50 border border-slate-200/70 rounded-full px-4 py-1.5 w-fit hover:scale-[1.02] transition-transform duration-300">
+                    <span class="flex h-2.5 w-2.5 relative">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-mint opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-brand-mint"></span>
+                    </span>
+                    <span class="text-xs font-semibold text-slate-600 tracking-wide">Status: Ready to Connect</span>
+                </div>
+
+                <!-- Main Dynamic Headline -->
+                <div class="space-y-4">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
+                        以 AI 賦能產業<br>
+                        <span class="bg-gradient-to-r from-[#00E5FF] via-[#7C3AED] to-[#FF6EC7] bg-clip-text text-transparent">
+                            用科技創造可能
+                        </span>
+                    </h1>
+                    <!-- Typewriter dynamic sub-header -->
+                    <div class="h-8 sm:h-10 flex items-center">
+                        <span id="typewriter-text" class="text-lg sm:text-xl font-medium text-slate-600 tracking-wide"></span>
+                        <span class="cursor h-6 sm:h-7"></span>
+                    </div>
+                </div>
+
+                <!-- Premium Intro Text -->
+                <p class="text-slate-500 text-base sm:text-lg max-w-xl leading-relaxed">
+                    致力於打破數位鴻溝，將頂尖人工智慧與大型語言模型（LLM）技術深度融入傳統農業與食品科技鏈條。提供企業級智慧化、自動化方案，推動產業升級與永續轉型。
+                </p>
+
+                <!-- Responsive Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a href="https://calendar.app.google/KuiFQdrkGVKqUZAi9" target="_blank" class="px-8 py-4 rounded-xl bg-slate-900 hover:bg-brand-blue text-white text-sm font-semibold tracking-wide shadow-xl shadow-slate-900/10 hover:shadow-brand-blue/20 transition-all duration-300 text-center flex items-center justify-center gap-2 group">
+                        <span>預約顧問諮詢</span>
+                        <i class="fa-solid fa-calendar-days text-sm group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                    <a href="#cases" class="px-8 py-4 rounded-xl glass-card text-slate-800 hover:text-brand-blue border border-slate-200 text-sm font-semibold tracking-wide shadow-sm hover:shadow-md transition-all duration-300 text-center flex items-center justify-center gap-2">
+                        <span>查看案例成果</span>
+                        <i class="fa-solid fa-chevron-down text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Graphic Column (Dynamic Interactive Canvas) -->
+            <div class="lg:col-span-5 relative w-full h-[350px] sm:h-[450px] lg:h-[500px] flex items-center justify-center">
+                <!-- Glass Ring Ornaments -->
+                <div class="absolute inset-0 border border-slate-100 rounded-full animate-[spin_40s_linear_infinite] pointer-events-none opacity-30"></div>
+                <div class="absolute inset-8 border border-dashed border-slate-200 rounded-full animate-[spin_25s_linear_infinite_reverse] pointer-events-none opacity-40"></div>
+                <div class="absolute inset-20 border border-slate-100 rounded-full pointer-events-none opacity-20"></div>
+
+                <!-- Floating Canvas containing Neural Web -->
+                <div class="relative w-[300px] sm:w-[400px] h-[300px] sm:h-[400px] rounded-3xl overflow-hidden glass-card border border-white/60 shadow-2xl flex items-center justify-center">
+                    <canvas id="neural-canvas" class="absolute inset-0 w-full h-full pointer-events-auto"></canvas>
+                    
+                    <!-- Center Brand Emblem inside Web -->
+                    <div class="absolute bg-white/90 shadow-lg border border-slate-100/80 w-20 h-20 rounded-2xl flex flex-col items-center justify-center gap-1 z-10 hover:scale-105 transition-transform cursor-pointer">
+                        <i class="fa-solid fa-microchip text-brand-blue text-2xl animate-pulse"></i>
+                        <span class="text-[9px] font-bold text-slate-400 tracking-wider">AI HUB</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-6 left-1/2 transform -translate-x-1/2 flex flex-col items-center space-y-2 cursor-pointer z-10 opacity-70 hover:opacity-100 transition-opacity">
+            <span class="text-[10px] uppercase tracking-widest font-bold text-slate-400">Discover</span>
+            <div class="w-6 h-10 border-2 border-slate-300 rounded-full p-1 flex justify-center">
+                <div class="w-1.5 h-3 bg-brand-blue rounded-full animate-bounce"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section - Brand Narrative -->
+    <section id="about" class="py-24 sm:py-32 relative">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            
+            <!-- Section Header -->
+            <div class="max-w-3xl mb-16 sm:mb-20 reveal">
+                <span class="text-xs font-bold text-brand-blue uppercase tracking-widest block mb-3">BRAND NARRATIVE</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+                    連結數據密碼與土地生命力：<br class="hidden sm:inline">
+                    <span class="bg-gradient-to-r from-brand-blue to-brand-purple bg-clip-text text-transparent">以技術賦能實體，用智慧繁榮生態</span>
+                </h2>
+            </div>
+
+            <!-- Narrative Content Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+                
+                <!-- Left Story Column -->
+                <div class="lg:col-span-7 space-y-8 text-slate-600 text-base sm:text-lg leading-relaxed reveal">
+                    <p class="font-medium text-slate-800">
+                        「當最先進的數位大腦落入大地，帶來的不是冰冷的機器感，而是對自然的永續守護與產值爆發。」
+                    </p>
+                    <p>
+                        我是<strong>陳冠宇 博士</strong>。身為一名資料科學工程師、AI 解決方案顧問，同時也是智慧農業技術講師。我的使命始終如一：將前沿 AI 技術、機器學習、LLM 開發與雲端架構，實地轉化為可落地、可持續，並能為企業及產地創造卓越價值的硬核方案。
+                    </p>
+                    <p>
+                        在智慧農業與食品科技領域，我深度探索如何利用演算法預測氣候、精準監控作物健康，以及運用生成式 AI 重構供應鏈和食安決策核心。這不僅僅是代碼的堆砌，更是一場關於糧食、永續和效率的科技變革。
+                    </p>
+                    <p>
+                        我將複雜的技術精煉成直觀的產業解答。從私有知識庫的架設、AI 智慧決策模型，到第一線生產者的數位增能培訓。我與無數企業和農業產銷組織緊密攜手，讓 AI 不再高遠，而是成為推動大地豐收的溫暖力量。
+                    </p>
+                </div>
+
+                <!-- Right Pillars Cards Column -->
+                <div class="lg:col-span-5 space-y-6 reveal">
+                    
+                    <!-- Narrative Pillar 1 -->
+                    <div class="glass-card p-6 sm:p-8 rounded-2xl border border-slate-100 hover:shadow-lg hover:shadow-slate-100/50 hover:-translate-y-1 transition-all duration-300">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center text-brand-blue shrink-0">
+                                <i class="fa-solid fa-compass-drafting text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-base font-bold text-slate-900 mb-1">精準、實戰、落地</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">
+                                    摒棄虛幻概念，只專注於能夠融入實際作業流程、驅動商業獲利與生產流程優化的具體 AI 方案。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Narrative Pillar 2 -->
+                    <div class="glass-card p-6 sm:p-8 rounded-2xl border border-slate-100 hover:shadow-lg hover:shadow-slate-100/50 hover:-translate-y-1 transition-all duration-300">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-purple-50 flex items-center justify-center text-brand-purple shrink-0">
+                                <i class="fa-solid fa-leaf text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-base font-bold text-slate-900 mb-1">科技與永續並蓄</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">
+                                    在提升農業產能的同時，兼顧環境友善與資源優化。以數據科學守護土壤與水源，共創永續未來。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Narrative Pillar 3 -->
+                    <div class="glass-card p-6 sm:p-8 rounded-2xl border border-slate-100 hover:shadow-lg hover:shadow-slate-100/50 hover:-translate-y-1 transition-all duration-300">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-50 flex items-center justify-center text-brand-mint shrink-0">
+                                <i class="fa-solid fa-chalkboard-user text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-base font-bold text-slate-900 mb-1">知識傳承與增能</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">
+                                    不只是交付代碼，更重視技術培訓。讓第一線經理人與工程師皆具備 AI 心態，主導自身的數位轉型。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="py-24 sm:py-32 bg-slate-50/50 relative">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            
+            <!-- Section Header -->
+            <div class="max-w-3xl mb-16 sm:mb-20 text-center mx-auto reveal">
+                <span class="text-xs font-bold text-brand-blue uppercase tracking-widest block mb-3">TECHNICAL EXPERTISE</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+                    融會貫通的全域技術棧
+                </h2>
+                <p class="text-slate-500 text-sm sm:text-base mt-4 max-w-xl mx-auto">
+                    覆蓋從底層演算法、數據架構，至頂層生成式 AI 應用與商業戰略的完整專業技能，打造堅不可摧的技術壁壘。
+                </p>
+            </div>
+
+            <!-- Skills Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 reveal">
+                
+                <!-- Skill 1 -->
+                <div class="glass-card p-8 rounded-2xl border border-slate-100 hover:border-brand-blue/30 hover:shadow-xl hover:shadow-brand-blue/5 hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-chart-line text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">Data Science</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed">
+                        精準多維度數據清洗、特徵工程與統計建模，從繁雜數據中挖掘具商業和落地價值的隱藏模式。
+                    </p>
+                </div>
+
+                <!-- Skill 2 -->
+                <div class="glass-card p-8 rounded-2xl border border-slate-100 hover:border-brand-purple/30 hover:shadow-xl hover:shadow-brand-purple/5 hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-purple-50 text-brand-purple flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-brain text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">Machine Learning</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed">
+                        精通經典監督與非監督式學習，深度學習神經網路、時間序列預測與影像特徵偵測。
+                    </p>
+                </div>
+
+                <!-- Skill 3 -->
+                <div class="glass-card p-8 rounded-2xl border border-slate-100 hover:border-brand-mint/30 hover:shadow-xl hover:shadow-brand-mint/5 hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-50 text-brand-mint flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-wand-magic-sparkles text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">Generative AI</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed">
+                        基於大模型的內容生成、程式碼輔助生成與圖像合成技術，精準提效繁重的手工智識產出。
+                    </p>
+                </div>
+
+                <!-- Skill 4 -->
+                <div class="glass-card p-8 rounded-2xl border border-slate-100 hover:border-brand-blue/30 hover:shadow-xl hover:shadow-brand-blue/5 hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-network-wired text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">LLM Applications</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed">
+                        架構企業內部 LLM 架構、RAG 檢索增強系統、多 Agent 自動化協同工作流，實現精確推理。
+                    </p>
+                </div>
+
+                <!-- Skill 5 -->
+                <div class="glass-card p-8 rounded-2xl border border-slate-100 hover:border-brand-purple/30 hover:shadow-xl hover:shadow-brand-purple/5 hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-purple-50 text-brand-purple flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-terminal text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">Prompt Engineering</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed">
+                        高階少樣本提示詞策略、思維鏈（CoT）、自抗思維與動態反思，完美控制 LLM 輸出精準度。
+                    </p>
+                </div>
+
+                <!-- Skill 6 -->
+                <div class="glass-card p-8 rounded-2xl border border-slate-100 hover:border-brand-mint/30 hover:shadow-xl hover:shadow-brand-mint/5 hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-50 text-brand-mint flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-brands fa-python text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">Python Development</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed">
+                        架構高效穩定的 Python 工程，熟練操作 PyTorch、TensorFlow、Pandas、FastAPI 等主流庫。
+                    </p>
+                </div>
+
+                <!-- Skill 7 -->
+                <div class="glass-card p-8 rounded-2xl border border-slate-100 hover:border-brand-blue/30 hover:shadow-xl hover:shadow-brand-blue/5 hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-cloud text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">GCP Cloud Architecture</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed">
+                        實施雲端大數據存儲、彈性計算、Serverless 部署，建構高可靠性與低延遲的 GCP AI 計算叢集。
+                    </p>
+                </div>
+
+                <!-- Skill 8 -->
+                <div class="glass-card p-8 rounded-2xl border border-slate-100 hover:border-brand-purple/30 hover:shadow-xl hover:shadow-brand-purple/5 hover:-translate-y-1 transition-all duration-300 group">
+                    <div class="w-12 h-12 rounded-xl bg-purple-50 text-brand-purple flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-lightbulb text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">AI Strategy Consulting</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed">
+                        精準梳理企業業務流程痛點，精確設計可行性的 AI 實施路線圖與 ROI 回報率精算。
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 sm:py-32 relative">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            
+            <!-- Section Header -->
+            <div class="max-w-3xl mb-16 sm:mb-20 reveal">
+                <span class="text-xs font-bold text-brand-blue uppercase tracking-widest block mb-3">CONSULTING SERVICES</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+                    專為企業轉型量身定製的諮詢方案
+                </h2>
+                <p class="text-slate-500 text-sm sm:text-base mt-4">
+                    不拘泥於表面流程，專注於利用尖端科技提供具備高度商業回報的實戰方案。
+                </p>
+            </div>
+
+            <!-- Services Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10 reveal">
+                
+                <!-- Service Card 1 -->
+                <div class="glass-card p-8 rounded-3xl border border-slate-100 shadow-lg hover:shadow-2xl hover:shadow-slate-100/80 transition-all duration-500 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brand-blue flex items-center justify-center mb-8 shadow-sm">
+                            <i class="fa-solid fa-chess-knight text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">AI 戰略規劃顧問</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-6">
+                            診斷企業核心痛點，梳理運營流程，定制分階段的 AI 落地方案、技術選型、ROI 評估與 AI 風險管理框架，確保戰略領先。
+                        </p>
+                        <div class="border-t border-slate-100 pt-4 mb-6">
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest block mb-1">商業價值</span>
+                            <span class="text-xs font-semibold text-brand-blue">縮短決策週期，規避技術錯判損失 35%+</span>
+                        </div>
+                    </div>
+                    <a href="https://calendar.app.google/KuiFQdrkGVKqUZAi9" target="_blank" class="text-xs font-bold text-slate-900 hover:text-brand-blue flex items-center gap-2 group mt-2">
+                        <span>預約諮詢</span>
+                        <i class="fa-solid fa-chevron-right text-[10px] group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="glass-card p-8 rounded-3xl border border-slate-100 shadow-lg hover:shadow-2xl hover:shadow-slate-100/80 transition-all duration-500 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-brand-mint flex items-center justify-center mb-8 shadow-sm">
+                            <i class="fa-solid fa-leaf text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">智慧農業解決方案</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-6">
+                            架設智慧感測與遙測系統，導入作物健康 AI 影像識別、土壤數據演算法分析與產量預測模型，以科技守護作物。
+                        </p>
+                        <div class="border-t border-slate-100 pt-4 mb-6">
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest block mb-1">商業價值</span>
+                            <span class="text-xs font-semibold text-brand-mint">精準控水施肥，提升每公頃作物產量達 25%</span>
+                        </div>
+                    </div>
+                    <a href="https://calendar.app.google/KuiFQdrkGVKqUZAi9" target="_blank" class="text-xs font-bold text-slate-900 hover:text-brand-blue flex items-center gap-2 group mt-2">
+                        <span>預約諮詢</span>
+                        <i class="fa-solid fa-chevron-right text-[10px] group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="glass-card p-8 rounded-3xl border border-slate-100 shadow-lg hover:shadow-2xl hover:shadow-slate-100/80 transition-all duration-500 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-purple-50 text-brand-purple flex items-center justify-center mb-8 shadow-sm">
+                            <i class="fa-solid fa-flask text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">食品科技 AI 應用</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-6">
+                            透過電腦視覺與感應數據進行食品瑕疵偵測、配方演算法分析優化與供應鏈食安預警，建立高標追溯系統。
+                        </p>
+                        <div class="border-t border-slate-100 pt-4 mb-6">
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest block mb-1">商業價值</span>
+                            <span class="text-xs font-semibold text-brand-purple">出廠檢驗錯誤率近零，降低品保人力成本 40%</span>
+                        </div>
+                    </div>
+                    <a href="https://calendar.app.google/KuiFQdrkGVKqUZAi9" target="_blank" class="text-xs font-bold text-slate-900 hover:text-brand-blue flex items-center gap-2 group mt-2">
+                        <span>預約諮詢</span>
+                        <i class="fa-solid fa-chevron-right text-[10px] group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="glass-card p-8 rounded-3xl border border-slate-100 shadow-lg hover:shadow-2xl hover:shadow-slate-100/80 transition-all duration-500 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-blue-50 text-brand-blue flex items-center justify-center mb-8 shadow-sm">
+                            <i class="fa-solid fa-bolt text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">生成式 AI 導入</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-6">
+                            引導企業開發多代理人（Agent）工作流，實現客戶服務自動化響應、銷售文案自動化生成與代碼庫智慧補全。
+                        </p>
+                        <div class="border-t border-slate-100 pt-4 mb-6">
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest block mb-1">商業價值</span>
+                            <span class="text-xs font-semibold text-brand-blue">提升員工日常生產力 50% 以上，省卻常規繁瑣</span>
+                        </div>
+                    </div>
+                    <a href="https://calendar.app.google/KuiFQdrkGVKqUZAi9" target="_blank" class="text-xs font-bold text-slate-900 hover:text-brand-blue flex items-center gap-2 group mt-2">
+                        <span>預約諮詢</span>
+                        <i class="fa-solid fa-chevron-right text-[10px] group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="glass-card p-8 rounded-3xl border border-slate-100 shadow-lg hover:shadow-2xl hover:shadow-slate-100/80 transition-all duration-500 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-purple-50 text-brand-purple flex items-center justify-center mb-8 shadow-sm">
+                            <i class="fa-solid fa-database text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">私有知識庫建置</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-6">
+                            基於向量數據庫與 RAG（檢索增強生成）技術，將企業多年的研發、財務、法務等文檔打造成零洩露的私有智能大腦。
+                        </p>
+                        <div class="border-t border-slate-100 pt-4 mb-6">
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest block mb-1">商業價值</span>
+                            <span class="text-xs font-semibold text-brand-purple">內部文檔調取與決策查閱時間由 2 小時縮減至 5 秒</span>
+                        </div>
+                    </div>
+                    <a href="https://calendar.app.google/KuiFQdrkGVKqUZAi9" target="_blank" class="text-xs font-bold text-slate-900 hover:text-brand-blue flex items-center gap-2 group mt-2">
+                        <span>預約諮詢</span>
+                        <i class="fa-solid fa-chevron-right text-[10px] group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="glass-card p-8 rounded-3xl border border-slate-100 shadow-lg hover:shadow-2xl hover:shadow-slate-100/80 transition-all duration-500 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-brand-mint flex items-center justify-center mb-8 shadow-sm">
+                            <i class="fa-solid fa-graduation-cap text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">AI 團隊培育顧問</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-6">
+                            一站式企業內部內訓，為研發與運營團隊傳遞最新的機器學習與 Prompt 提示工程實踐，建立自運行的 AI 人才梯隊。
+                        </p>
+                        <div class="border-t border-slate-100 pt-4 mb-6">
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest block mb-1">商業價值</span>
+                            <span class="text-xs font-semibold text-brand-mint">重塑內部研發體系，完全主導企業自主迭代能力</span>
+                        </div>
+                    </div>
+                    <a href="https://calendar.app.google/KuiFQdrkGVKqUZAi9" target="_blank" class="text-xs font-bold text-slate-900 hover:text-brand-blue flex items-center gap-2 group mt-2">
+                        <span>預約諮詢</span>
+                        <i class="fa-solid fa-chevron-right text-[10px] group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="cases" class="py-24 sm:py-32 bg-slate-50/50 relative">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            
+            <!-- Section Header -->
+            <div class="max-w-3xl mb-16 sm:mb-20 reveal">
+                <span class="text-xs font-bold text-brand-blue uppercase tracking-widest block mb-3">CASE STUDIES</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+                    轉型實踐：引領多產業落地之 AI 奇蹟
+                </h2>
+                <p class="text-slate-500 text-sm sm:text-base mt-4">
+                    真實的數據、客觀的指標、扎實的工程，驗證了我們如何將新興科技精準轉化為無懈可擊的商業實力。
+                </p>
+            </div>
+
+            <!-- Cases Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 reveal">
+                
+                <!-- Case Study 1 -->
+                <div class="glass-card rounded-3xl overflow-hidden border border-slate-100 shadow-md hover:shadow-2xl transition-all duration-500 flex flex-col group">
+                    <!-- Tech Meta Tags -->
+                    <div class="p-6 sm:p-8 flex-1">
+                        <div class="flex items-center space-x-2 mb-4">
+                            <span class="px-3 py-1 bg-emerald-50 text-brand-mint text-[10px] font-bold tracking-wider uppercase rounded-full">智慧農業</span>
+                            <span class="text-slate-400 text-xs">・ 18 個月部署週期</span>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mb-4 group-hover:text-brand-blue transition-colors">
+                            微型氣候感知與果實品質 AI 智慧預測系統
+                        </h3>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-6">
+                            <strong>專案背景：</strong>精緻作物面臨極端氣候，無法預測產收期與外觀品質，導致採收人力安排無序及損耗高。 <br>
+                            <strong>技術架構：</strong>IoT 傳感器數據 + 卷積神經網路 (CNN) 影像分析 + 梯度提升樹時間序列模型。 <br>
+                            <strong>解決方案：</strong>在百公頃農場佈建動態感應網路，自動辨識果實大小與病斑，並整合天氣雷達預測模型，主動推送採摘排程。
+                        </p>
+                        <!-- Dynamic Stat List -->
+                        <div class="grid grid-cols-3 gap-4 border-t border-slate-100 pt-6">
+                            <div>
+                                <span class="text-2xl font-black text-brand-blue">25%</span>
+                                <span class="text-[10px] font-semibold text-slate-400 block tracking-wider uppercase mt-1">產量增加</span>
+                            </div>
+                            <div>
+                                <span class="text-2xl font-black text-brand-purple">40%</span>
+                                <span class="text-[10px] font-semibold text-slate-400 block tracking-wider uppercase mt-1">耗損率下降</span>
+                            </div>
+                            <div>
+                                <span class="text-2xl font-black text-brand-mint">3X</span>
+                                <span class="text-[10px] font-semibold text-slate-400 block tracking-wider uppercase mt-1">ROI 回報</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 2 -->
+                <div class="glass-card rounded-3xl overflow-hidden border border-slate-100 shadow-md hover:shadow-2xl transition-all duration-500 flex flex-col group">
+                    <div class="p-6 sm:p-8 flex-1">
+                        <div class="flex items-center space-x-2 mb-4">
+                            <span class="px-3 py-1 bg-purple-50 text-brand-purple text-[10px] font-bold tracking-wider uppercase rounded-full">食品科技</span>
+                            <span class="text-slate-400 text-xs">・ 12 個月部署週期</span>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mb-4 group-hover:text-brand-blue transition-colors">
+                            自動化食品瑕疵精準檢測與配方優化 AI 平台
+                        </h3>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-6">
+                            <strong>專案背景：</strong>食品加工廠質檢高度依賴人工，檢索速度慢且評判標準不一，限制產線擴產效率。 <br>
+                            <strong>技術架構：</strong>High-speed Line Scan Camera + 遷移學習 YOLOv8 + 多目標優化遺傳演算法。 <br>
+                            <strong>解決方案：</strong>開發高精度高速相機即時比對產線成品，精確揪出微米級異物及顏色偏差，並建立機器學習演算法動態回饋烤爐參數。
+                        </p>
+                        <div class="grid grid-cols-3 gap-4 border-t border-slate-100 pt-6">
+                            <div>
+                                <span class="text-2xl font-black text-brand-blue">99.8%</span>
+                                <span class="text-[10px] font-semibold text-slate-400 block tracking-wider uppercase mt-1">瑕疵檢出率</span>
+                            </div>
+                            <div>
+                                <span class="text-2xl font-black text-brand-purple">1/10</span>
+                                <span class="text-[10px] font-semibold text-slate-400 block tracking-wider uppercase mt-1">人工質檢耗時</span>
+                            </div>
+                            <div>
+                                <span class="text-2xl font-black text-brand-mint">45%</span>
+                                <span class="text-[10px] font-semibold text-slate-400 block tracking-wider uppercase mt-1">人力成本省卻</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 3 -->
+                <div class="glass-card rounded-3xl overflow-hidden border border-slate-100 shadow-md hover:shadow-2xl transition-all duration-500 flex flex-col group">
+                    <div class="p-6 sm:p-8 flex-1">
+                        <div class="flex items-center space-x-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-50 text-brand-blue text-[10px] font-bold tracking-wider uppercase rounded-full">企業 AI 轉型</span>
+                            <span class="text-slate-400 text-xs">・ 6 個月部署週期</span>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mb-4 group-hover:text-brand-blue transition-colors">
+                            跨國農業供應鏈精準需求預測與自動採購平台
+                        </h3>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-6">
+                            <strong>專案背景：</strong>生鮮供應鏈保存期短，對全球市場供需、物流阻礙、匯率波動預判不足常導致滯銷損失。 <br>
+                            <strong>技術架構：</strong>Transformer 時間序列預測 + GCP BigQuery 巨量數據整合 + 自動優化採購鏈模型。 <br>
+                            <strong>解決方案：</strong>整合大宗海關數據與全球歷史零售業績，建構動態供需沙盤推演，對採購端和分裝物流端進行自動定價與自動匹配。
+                        </p>
+                        <div class="grid grid-cols-3 gap-4 border-t border-slate-100 pt-6">
+                            <div>
+                                <span class="text-2xl font-black text-brand-blue">30M</span>
+                                <span class="text-[10px] font-semibold text-slate-400 block tracking-wider uppercase mt-1">年營收增長</span>
+                            </div>
+                            <div>
+                                <span class="text-2xl font-black text-brand-purple">88%</span>
+                                <span class="text-[10px] font-semibold text-slate-400 block tracking-wider uppercase mt-1">預測準確率</span>
+                            </div>
+                            <div>
+                                <span class="text-2xl font-black text-brand-mint">20%</span>
+                                <span class="text-[10px] font-semibold text-slate-400 block tracking-wider uppercase mt-1">庫存耗損遞減</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 4 -->
+                <div class="glass-card rounded-3xl overflow-hidden border border-slate-100 shadow-md hover:shadow-2xl transition-all duration-500 flex flex-col group">
+                    <div class="p-6 sm:p-8 flex-1">
+                        <div class="flex items-center space-x-2 mb-4">
+                            <span class="px-3 py-1 bg-slate-100 text-slate-600 text-[10px] font-bold tracking-wider uppercase rounded-full">LLM 應用</span>
+                            <span class="text-slate-400 text-xs">・ 4 個月部署週期</span>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mb-4 group-hover:text-brand-blue transition-colors">
+                            企業私有食安法規與育種專利大腦 (RAG)
+                        </h3>
+                        <p class="text-sm text-slate-500 leading-relaxed mb-6">
+                            <strong>專案背景：</strong>食品大廠需面對全球海量多變的合規法規、育種專利說明，審閱及合規查驗耗時數週，合規成本攀升。 <br>
+                            <strong>技術架構：</strong>OpenAI GPT-4 / Llama 3 微調 + LangChain + Pinecone 向量數據庫 + RAG 技術。 <br>
+                            <strong>解決方案：</strong>建立專利與各國法律條文的深度索引庫，輔以語意檢索及精確邏輯推理，並搭配智能審核 AI Agent 提供一鍵自動分析。
+                        </p>
+                        <div class="grid grid-cols-3 gap-4 border-t border-slate-100 pt-6">
+                            <div>
+                                <span class="text-2xl font-black text-brand-blue">99%</span>
+                                <span class="text-[10px] font-semibold text-slate-400 block tracking-wider uppercase mt-1">精確答覆率</span>
+                            </div>
+                            <div>
+                                <span class="text-2xl font-black text-brand-purple">2 hr</span>
+                                <span class="text-[10px] font-semibold text-slate-400 block tracking-wider uppercase mt-1">原合規耗時 14 天</span>
+                            </div>
+                            <div>
+                                <span class="text-2xl font-black text-brand-mint">0 次</span>
+                                <span class="text-[10px] font-semibold text-slate-400 block tracking-wider uppercase mt-1">專利侵權事故</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Personal Impact Statistics -->
+    <section class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <!-- Abstract Tech Grid for stats -->
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 text-center">
+                
+                <!-- Stat Item 1 -->
+                <div class="space-y-2">
+                    <span class="text-xs font-bold text-brand-mint tracking-wider uppercase block">實務沉澱</span>
+                    <div class="text-4xl sm:text-5xl font-extrabold flex items-center justify-center">
+                        <span class="counter" data-target="3">0</span><span class="text-brand-mint font-medium">+</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-400">年深度產業落地經驗</p>
+                </div>
+
+                <!-- Stat Item 2 -->
+                <div class="space-y-2">
+                    <span class="text-xs font-bold text-brand-mint tracking-wider uppercase block">企業信賴</span>
+                    <div class="text-4xl sm:text-5xl font-extrabold flex items-center justify-center">
+                        <span class="counter" data-target="15">0</span><span class="text-brand-mint font-medium">+</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-400">跨領域中大型合作企業</p>
+                </div>
+
+                <!-- Stat Item 3 -->
+                <div class="space-y-2">
+                    <span class="text-xs font-bold text-brand-mint tracking-wider uppercase block">產值賦能</span>
+                    <div class="text-4xl sm:text-5xl font-extrabold flex items-center justify-center">
+                        <span class="text-xs text-brand-mint font-semibold mr-1">NTD</span><span class="counter" data-target="150">0</span><span class="text-brand-mint font-medium">M+</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-400">累計協助企業提升商業價值</p>
+                </div>
+
+                <!-- Stat Item 4 -->
+                <div class="space-y-2">
+                    <span class="text-xs font-bold text-brand-mint tracking-wider uppercase block">技術布道</span>
+                    <div class="text-4xl sm:text-5xl font-extrabold flex items-center justify-center">
+                        <span class="counter" data-target="50">0</span><span class="text-brand-mint font-medium">+</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-400">主題技術演講與內訓課</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-24 sm:py-32 relative">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            
+            <!-- Section Header -->
+            <div class="max-w-3xl mb-16 sm:mb-20 reveal">
+                <span class="text-xs font-bold text-brand-blue uppercase tracking-widest block mb-3">TESTIMONIALS</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+                    領先者的真實聲音
+                </h2>
+                <p class="text-slate-500 text-sm sm:text-base mt-4">
+                    聽聽共同與我們披荊斬棘、攻克數位鴻溝與轉型瓶頸的企業領袖和產業大師對我們的評價。
+                </p>
+            </div>
+
+            <!-- Testimonial Slider Frame -->
+            <div class="relative max-w-4xl mx-auto reveal">
+                <!-- Outer Glass Card Carousel container -->
+                <div class="overflow-hidden relative rounded-3xl glass-card border border-slate-100 p-8 sm:p-12 shadow-xl">
+                    <div id="testimonial-slider" class="flex transition-transform duration-500 ease-in-out">
+                        
+                        <!-- Slide 1 -->
+                        <div class="min-w-full flex-shrink-0 flex flex-col justify-between space-y-8">
+                            <i class="fa-solid fa-quote-left text-4xl text-slate-200/80"></i>
+                            <p class="text-slate-700 text-base sm:text-lg leading-relaxed italic">
+                                「陳博士對 AI 演算法與生鮮產業物流本質的理解非常驚人。我們在東南亞佈署智慧感應氣候預測模型後，採摘計畫優化程度前所未有。這是這幾年我們做過回報率最高的一筆技術投資。」
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center text-slate-400">
+                                    <i class="fa-solid fa-user-tie text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-bold text-slate-900">王志峰 董事長</h4>
+                                    <p class="text-[10px] text-slate-400 font-medium tracking-wide uppercase mt-0.5">綠意環球農業控股集團</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="min-w-full flex-shrink-0 flex flex-col justify-between space-y-8">
+                            <i class="fa-solid fa-quote-left text-4xl text-slate-200/80"></i>
+                            <p class="text-slate-700 text-base sm:text-lg leading-relaxed italic">
+                                「以前我們一直以為 AI 是大科技公司才玩得起的東西。陳博士用極其親和與直觀的方式，為我們的食品質檢流水線量身定制了瑕疵影像辨識方案，不僅部署迅速，精確度更遠超原人工檢驗。」
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center text-slate-400">
+                                    <i class="fa-solid fa-user-tie text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-bold text-slate-900">林雅慧 總經理</h4>
+                                    <p class="text-[10px] text-slate-400 font-medium tracking-wide uppercase mt-0.5">優鮮精緻食品加工股份公司</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="min-w-full flex-shrink-0 flex flex-col justify-between space-y-8">
+                            <i class="fa-solid fa-quote-left text-4xl text-slate-200/80"></i>
+                            <p class="text-slate-700 text-base sm:text-lg leading-relaxed italic">
+                                「內訓課程非常震撼。不僅在黑板上講公式，更直接帶領我們團隊現場在本地搭建 RAG 私有知識庫，現在我們的法規與研發審查效率大幅飆升，這才叫真正的 AI 技術落地！」
+                            </p>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center text-slate-400">
+                                    <i class="fa-solid fa-user-tie text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-bold text-slate-900">張子敬 研發副總裁</h4>
+                                    <p class="text-[10px] text-slate-400 font-medium tracking-wide uppercase mt-0.5">宏泰生醫科技研發中心</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Carousel Controls -->
+                <div class="flex justify-end space-x-3 mt-6">
+                    <button id="carousel-prev" class="w-11 h-11 rounded-xl glass-card border border-slate-200 text-slate-600 hover:text-brand-blue flex items-center justify-center hover:scale-105 transition-all">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+                    <button id="carousel-next" class="w-11 h-11 rounded-xl glass-card border border-slate-200 text-slate-600 hover:text-brand-blue flex items-center justify-center hover:scale-105 transition-all">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Blog / Insights Section -->
+    <section id="blog" class="py-24 sm:py-32 bg-slate-50/50 relative">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            
+            <!-- Section Header -->
+            <div class="max-w-3xl mb-16 sm:mb-20 reveal">
+                <span class="text-xs font-bold text-brand-blue uppercase tracking-widest block mb-3">INSIGHTS BLOG</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+                    智庫專欄：數據、AI、土地與未來
+                </h2>
+                <p class="text-slate-500 text-sm sm:text-base mt-4">
+                    站在新科技最前沿，用深刻透徹的專業文字，記錄並分享實戰工程中的反思與行業趨勢前瞻。
+                </p>
+            </div>
+
+            <!-- Blog Grid (Notion/Medium minimalist style) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10 reveal">
+                
+                <!-- Blog Post 1 -->
+                <article class="glass-card rounded-3xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+                    <!-- Featured Image Area -->
+                    <div class="h-48 bg-gradient-to-br from-brand-blue/20 to-brand-blue/5 border-b border-slate-100 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 opacity-10">
+                            <div class="absolute top-4 right-8 w-32 h-32 rounded-full border-2 border-brand-blue"></div>
+                            <div class="absolute bottom-8 left-4 w-24 h-24 rounded-full bg-brand-blue/30"></div>
+                        </div>
+                        <div class="relative z-10 text-center">
+                            <i class="fa-solid fa-brain text-5xl text-brand-blue mb-2"></i>
+                            <p class="text-xs font-semibold text-brand-blue/70">LLM Agent Workflows</p>
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-8">
+                        <div class="flex items-center space-x-2 mb-4">
+                            <span class="text-xs font-bold text-brand-blue">LLM & Prompt</span>
+                            <span class="text-slate-300 text-xs">・</span>
+                            <span class="text-xs text-slate-400">June 2026</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-3 group-hover:text-brand-blue transition-colors">
+                            多 Agent 智能代理工作流在生鮮貿易鏈的應用實踐與踩坑全記錄
+                        </h3>
+                        <p class="text-sm text-slate-500 leading-relaxed line-clamp-3">
+                            如何在大語言模型幻覺與精確數字要求極高的合規鏈中，架構具備主動回饋與反思（Reflexion）機制的 LLM Agent。
+                        </p>
+                    </div>
+                    <div class="p-6 sm:p-8 pt-0 border-t border-slate-100 mt-4 flex items-center justify-between">
+                        <span class="text-xs font-bold text-slate-400">5 Min Read</span>
+                        <a href="https://calendar.app.google/KuiFQdrkGVKqUZAi9" target="_blank" class="text-xs font-bold text-brand-blue flex items-center gap-1">
+                            <span>閱讀原文</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="glass-card rounded-3xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+                    <!-- Featured Image Area -->
+                    <div class="h-48 bg-gradient-to-br from-brand-mint/20 to-brand-mint/5 border-b border-slate-100 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 opacity-10">
+                            <div class="absolute top-6 left-6 w-28 h-28 rounded-full border-2 border-brand-mint"></div>
+                            <div class="absolute bottom-4 right-8 w-36 h-36 rounded-full bg-brand-mint/30"></div>
+                        </div>
+                        <div class="relative z-10 text-center">
+                            <i class="fa-solid fa-leaf text-5xl text-brand-mint mb-2"></i>
+                            <p class="text-xs font-semibold text-brand-mint/70">Smart Agriculture Analytics</p>
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-8">
+                        <div class="flex items-center space-x-2 mb-4">
+                            <span class="text-xs font-bold text-brand-mint">智慧農業</span>
+                            <span class="text-slate-300 text-xs">・</span>
+                            <span class="text-xs text-slate-400">May 2026</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-3 group-hover:text-brand-blue transition-colors">
+                            從土壤數據到神經網絡：基於 LSTM 模型預測精密溫室微氣候與灌溉排程
+                        </h3>
+                        <p class="text-sm text-slate-500 leading-relaxed line-clamp-3">
+                            探討時間序列卷積網絡與 LSTM 在百公頃精緻農業生產中，對於作物光合作用效率與精準灌溉排程演算法的終極融合優化。
+                        </p>
+                    </div>
+                    <div class="p-6 sm:p-8 pt-0 border-t border-slate-100 mt-4 flex items-center justify-between">
+                        <span class="text-xs font-bold text-slate-400">8 Min Read</span>
+                        <a href="https://calendar.app.google/KuiFQdrkGVKqUZAi9" target="_blank" class="text-xs font-bold text-brand-blue flex items-center gap-1">
+                            <span>閱讀原文</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="glass-card rounded-3xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+                    <!-- Featured Image Area -->
+                    <div class="h-48 bg-gradient-to-br from-brand-purple/20 to-brand-purple/5 border-b border-slate-100 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 opacity-10">
+                            <div class="absolute top-8 right-6 w-32 h-32 rounded-full border-2 border-brand-purple"></div>
+                            <div class="absolute bottom-6 left-8 w-28 h-28 rounded-full bg-brand-purple/30"></div>
+                        </div>
+                        <div class="relative z-10 text-center">
+                            <i class="fa-solid fa-chart-line text-5xl text-brand-purple mb-2"></i>
+                            <p class="text-xs font-semibold text-brand-purple/70">AI Implementation Strategy</p>
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-8">
+                        <div class="flex items-center space-x-2 mb-4">
+                            <span class="text-xs font-bold text-brand-purple">資料科學</span>
+                            <span class="text-slate-300 text-xs">・</span>
+                            <span class="text-xs text-slate-400">April 2026</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-3 group-hover:text-brand-blue transition-colors">
+                            中小企業導入 AI 的大坑：為什麼不應該一上來就盲目「微調微調」模型？
+                        </h3>
+                        <p class="text-sm text-slate-500 leading-relaxed line-clamp-3">
+                            深入解析數據收集品質的重要性，以及為什麼大部分傳統或中小企業的 AI 落地問題，僅靠精確的 RAG 與 Prompt Engineering 就能優雅解碼。
+                        </p>
+                    </div>
+                    <div class="p-6 sm:p-8 pt-0 border-t border-slate-100 mt-4 flex items-center justify-between">
+                        <span class="text-xs font-bold text-slate-400">6 Min Read</span>
+                        <a href="https://calendar.app.google/KuiFQdrkGVKqUZAi9" target="_blank" class="text-xs font-bold text-brand-blue flex items-center gap-1">
+                            <span>閱讀原文</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Core Products & Technology Solutions -->
+    <section id="solutions" class="py-24 sm:py-32">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="max-w-3xl mx-auto text-center mb-12 reveal">
+                <span class="text-xs font-bold text-brand-blue uppercase tracking-widest block mb-3">核心產品與技術解決方案</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">智慧農業場域與研發實驗室的三大技術解決方案</h2>
+                <p class="mt-4 text-slate-500 text-sm sm:text-base leading-relaxed">以下方案結合行銷自動化、合規科技與 RAG 智慧問答，一站式展現我們的實作能量。</p>
+            </div>
+
+            <div class="grid gap-6 lg:grid-cols-3">
+                <a href="https://courses.taiwanmds.com/product/information?p=02c0c7b9ec7b11f0b3480242ac110002" target="_blank" class="group glass-card rounded-3xl border border-slate-200/80 p-8 hover:-translate-y-1 transition-transform duration-300">
+                    <div class="w-14 h-14 rounded-3xl bg-brand-blue/10 text-brand-blue flex items-center justify-center mb-6">
+                        <i class="fa-brands fa-github text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">智慧農業場域-花蓮</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        <span class="inline-flex items-center gap-1">
+                            <i class="fa-solid fa-chart-line text-brand-blue"></i>
+                            訂閱Vibe Coding行銷數據分析學習圈，
+                        </span>
+                        <span class="block mt-2 inline-flex items-center gap-1">
+                            <i class="fa-solid fa-wand-magic-sparkles text-brand-blue"></i>
+                            跟著我們一同走入行銷數據分析與vibe coding自動化的世界。
+                        </span>
+                    </p>
+                </a>
+
+                <a href="https://judgai.com/" target="_blank" class="group glass-card rounded-3xl border border-slate-200/80 p-8 hover:-translate-y-1 transition-transform duration-300">
+                    <div class="w-14 h-14 rounded-3xl bg-brand-purple/10 text-brand-purple flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-shield-halved text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">智慧農業場域-台南</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        <span class="inline-flex items-center gap-1">
+                            <i class="fa-solid fa-book-open text-brand-purple"></i>
+                            從經驗、法條到正確說明，
+                        </span>
+                        <span class="block mt-2 inline-flex items-center gap-1">
+                            <i class="fa-solid fa-handshake text-brand-purple"></i>
+                            奇點讓每位保險專業者擁有一位懂法的科技夥伴。
+                        </span>
+                    </p>
+                </a>
+
+                <a href="https://judgai.com/saymind" target="_blank" class="group glass-card rounded-3xl border border-slate-200/80 p-8 hover:-translate-y-1 transition-transform duration-300">
+                    <div class="w-14 h-14 rounded-3xl bg-brand-mint/10 text-brand-mint flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-flask text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">智慧農業研發實驗室</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">
+                        <span class="inline-flex items-center gap-1">
+                            <i class="fa-solid fa-brain text-brand-mint"></i>
+                            使用 LangChain 搭建的 RAG 系統，
+                        </span>
+                        <span class="block mt-2 inline-flex items-center gap-1">
+                            <i class="fa-solid fa-file-pdf text-brand-mint"></i>
+                            可上傳 PDF 並進行精準問答。
+                        </span>
+                    </p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social & Community Links Section -->
+    <section class="py-20 sm:py-28 relative">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center mb-12 reveal">
+                <span class="text-xs font-bold text-brand-blue uppercase tracking-widest block mb-3">多元社群連結</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">連接我們的社群</h2>
+                <p class="mt-4 text-slate-500 text-sm sm:text-base">在 LINE、Facebook、LinkedIn 和 GitHub 上追蹤我們，獲取最新的 AI 與智慧農業前沿資訊。</p>
+            </div>
+
+            <!-- Social Links Grid - Dependencies Style -->
+            <div class="grid gap-4 sm:gap-6 md:grid-cols-2 lg:grid-cols-4 max-w-5xl mx-auto">
+                <!-- LINE -->
+                <a href="https://aistudy.pse.is/linemdsgroup" target="_blank" class="group glass-card rounded-2xl border border-slate-200/80 p-6 text-center hover:-translate-y-1 transition-all duration-300 flex flex-col items-center justify-center">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#00B900] to-[#00A600] flex items-center justify-center text-white mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-brands fa-line text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-sm mb-1">LINE 社群</h3>
+                    <p class="text-xs text-slate-500">加入我們的 LINE 官方帳號</p>
+                </a>
+
+                <!-- Facebook -->
+                <a href="https://www.intelligentagri.com.tw/" target="_blank" class="group glass-card rounded-2xl border border-slate-200/80 p-6 text-center hover:-translate-y-1 transition-all duration-300 flex flex-col items-center justify-center">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#1877F2] to-[#0A66C2] flex items-center justify-center text-white mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-brands fa-facebook-f text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-sm mb-1">Facebook</h3>
+                    <p class="text-xs text-slate-500">追蹤我們的粉絲專頁</p>
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="https://linkedin.com/in/eveynchen" target="_blank" class="group glass-card rounded-2xl border border-slate-200/80 p-6 text-center hover:-translate-y-1 transition-all duration-300 flex flex-col items-center justify-center">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#0077B5] to-[#004182] flex items-center justify-center text-white mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-brands fa-linkedin-in text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-sm mb-1">LinkedIn</h3>
+                    <p class="text-xs text-slate-500">連結職業發展平台</p>
+                </a>
+
+                <!-- GitHub -->
+                <a href="https://github.com/eveynchen" target="_blank" class="group glass-card rounded-2xl border border-slate-200/80 p-6 text-center hover:-translate-y-1 transition-all duration-300 flex flex-col items-center justify-center">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#333333] to-[#000000] flex items-center justify-center text-white mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-brands fa-github text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-sm mb-1">GitHub</h3>
+                    <p class="text-xs text-slate-500">查看我們的開源專案</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="py-20 sm:py-28 bg-gradient-to-br from-slate-50 to-slate-100/50 relative">
+        <div class="max-w-5xl mx-auto px-6 lg:px-12">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Left: Form Info -->
+                <div class="reveal">
+                    <span class="text-xs font-bold text-brand-blue uppercase tracking-widest block mb-3">聯絡我們</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-6">
+                        告訴我們您的需求
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base mb-6 leading-relaxed">
+                        無論您是需要 AI 戰略諮詢、智慧農業落地方案、還是企業 LLM 系統建構，填寫下方表單讓我們了解您的需求，我們將在 24 小時內與您聯絡。
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3">
+                            <div class="flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check-circle text-brand-blue text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-slate-900 text-sm">快速回應</h4>
+                                <p class="text-xs text-slate-500 mt-1">24 小時內獲得專業回覆</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check-circle text-brand-blue text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-slate-900 text-sm">專業諮詢</h4>
+                                <p class="text-xs text-slate-500 mt-1">由陳冠宇博士團隊親自評估</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check-circle text-brand-blue text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-slate-900 text-sm">客製方案</h4>
+                                <p class="text-xs text-slate-500 mt-1">根據您的需求打造專屬解決方案</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: CTA Card -->
+                <div class="glass-card rounded-3xl border border-slate-200/80 p-8 sm:p-10 shadow-xl">
+                    <div class="text-center space-y-6">
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900 mb-2">填寫需求表單</h3>
+                            <p class="text-sm text-slate-500">告訴我們您的 AI 轉型計劃</p>
+                        </div>
+
+                        <div class="flex items-center justify-center w-16 h-16 rounded-2xl bg-brand-blue/10 text-brand-blue mx-auto">
+                            <i class="fa-solid fa-file-lines text-2xl"></i>
+                        </div>
+
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            點擊下方按鈕填寫您的需求表單，我們將根據您的業務規模、技術基礎與目標，提供最適切的 AI 解決方案與合作方式。
+                        </p>
+
+                        <a href="https://forms.gle/chdhMWmWMXX4PDXF6" target="_blank" class="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-brand-blue to-brand-purple hover:from-brand-blue/90 hover:to-brand-purple/90 text-white font-bold text-sm tracking-wide shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2 group">
+                            <span>開始填寫表單</span>
+                            <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+
+                        <p class="text-xs text-slate-400">預計填寫時間：3-5 分鐘</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section id="contact" class="py-24 sm:py-32 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+            
+            <div class="glass-card rounded-3xl border border-slate-100 p-8 sm:p-16 shadow-2xl bg-white/80 backdrop-blur-xl relative">
+                <!-- Background decorative ring for CTA -->
+                <div class="absolute -top-12 -right-12 w-48 h-48 rounded-full border border-dashed border-slate-200 pointer-events-none"></div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Left Column: CTA Pitch -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <span class="text-xs font-bold text-brand-blue uppercase tracking-widest block mb-2">READY TO LEAP?</span>
+                        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+                            現在就開始您的<br class="hidden sm:inline">
+                            <span class="bg-gradient-to-r from-brand-blue via-brand-purple to-brand-mint bg-clip-text text-transparent">AI 生態大變革</span>
+                        </h2>
+                        <p class="text-slate-500 text-sm sm:text-base max-w-lg leading-relaxed">
+                            不論您是需要高屋建瓴的 AI 戰略梳理、硬核落地智慧農業模型、還是私有 RAG 企業大腦，我們都能以最頂級的專業素養，引領您的品牌踏入高收益科技未來。
+                        </p>
+                        
+                        <!-- Contact Infos -->
+                        <div class="space-y-4 pt-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-slate-50 flex items-center justify-center text-slate-600">
+                                    <i class="fa-regular fa-envelope text-sm"></i>
+                                </div>
+                                <span class="text-sm font-semibold text-slate-700">advisor@evelynchen.ai</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-slate-50 flex items-center justify-center text-slate-600">
+                                    <i class="fa-brands fa-linkedin-in text-sm"></i>
+                                </div>
+                                <a href="https://linkedin.com" target="_blank" class="text-sm font-semibold text-slate-700 hover:text-brand-blue transition-colors">LinkedIn Profile</a>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-slate-50 flex items-center justify-center text-slate-600">
+                                    <i class="fa-brands fa-github text-sm"></i>
+                                </div>
+                                <a href="https://github.com" target="_blank" class="text-sm font-semibold text-slate-700 hover:text-brand-blue transition-colors">GitHub Repository</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Direct Booking Link Card -->
+                    <div class="lg:col-span-5 flex flex-col justify-center">
+                        <div class="glass-card-dark rounded-2xl p-6 sm:p-8 border border-slate-200/50 flex flex-col justify-between space-y-6">
+                            <div class="space-y-2">
+                                <h3 class="text-lg font-bold text-slate-900">1對1 高端顧問諮詢</h3>
+                                <p class="text-xs text-slate-500 leading-relaxed">
+                                    由陳冠宇博士直接主導，進行 30 分鐘流程診斷與落地可能性評估。名額有限，請預先預約。
+                                </p>
+                            </div>
+                            
+                            <a href="https://calendar.app.google/KuiFQdrkGVKqUZAi9" target="_blank" class="w-full py-4 rounded-xl bg-slate-900 hover:bg-brand-blue text-white text-center font-bold text-xs tracking-wider uppercase shadow-lg shadow-slate-900/10 hover:shadow-brand-blue/20 transition-all duration-300 block">
+                                立即預約 AI 顧問諮詢
+                            </a>
+
+                            <div class="text-center">
+                                <span class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">
+                                    Powered by Google Calendar Booking
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Scroll To Top Button -->
+    <button id="back-to-top" class="fixed bottom-6 right-6 w-11 h-11 rounded-xl glass-card border border-slate-200 text-slate-600 hover:text-brand-blue flex items-center justify-center translate-y-20 opacity-0 transition-all duration-500 z-50 hover:scale-105 shadow-md">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Premium Footer -->
+    <footer class="py-12 border-t border-slate-100 bg-white relative z-10">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center space-x-3">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-brand-blue to-brand-purple flex items-center justify-center text-white font-bold text-sm">
+                    <i class="fa-solid fa-seedling"></i>
+                </div>
+                <span class="text-sm font-bold text-slate-900">陳冠宇 博士 | AI 智慧農業與科技顧問</span>
+            </div>
+            
+            <p class="text-xs text-slate-400">
+                &copy; 2026 Dr. Evelyn Chen. All rights reserved. Premium SaaS and AI Technology Solutions.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Core JavaScript -->
+    <script>
+        // Typewriter Effect Logic
+        const phrases = [
+            "資料科學工程師",
+            "AI 解決方案顧問",
+            "智慧農業技術講師"
+        ];
+        let phraseIdx = 0;
+        let charIdx = 0;
+        let isDeleting = false;
+        const speed = 100;
+        const delay = 2000;
+        const typewriterEl = document.getElementById("typewriter-text");
+
+        function type() {
+            const current = phrases[phraseIdx];
+            if (isDeleting) {
+                typewriterEl.textContent = current.substring(0, charIdx - 1);
+                charIdx--;
+            } else {
+                typewriterEl.textContent = current.substring(0, charIdx + 1);
+                charIdx++;
+            }
+
+            if (!isDeleting && charIdx === current.length) {
+                isDeleting = true;
+                setTimeout(type, delay);
+            } else if (isDeleting && charIdx === 0) {
+                isDeleting = false;
+                phraseIdx = (phraseIdx + 1) % phrases.length;
+                setTimeout(type, 500);
+            } else {
+                setTimeout(type, isDeleting ? speed / 2 : speed);
+            }
+        }
+
+        // Neural Network Background Canvas Code
+        const canvas = document.getElementById("neural-canvas");
+        const ctx = canvas.getContext("2d");
+        let particles = [];
+        let mouse = { x: null, y: null, radius: 100 };
+
+        function resizeCanvas() {
+            const rect = canvas.parentNode.getBoundingClientRect();
+            canvas.width = rect.width;
+            canvas.height = rect.height;
+        }
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.vx = (Math.random() - 0.5) * 0.5;
+                this.vy = (Math.random() - 0.5) * 0.5;
+                this.radius = Math.random() * 2 + 1.5;
+            }
+            update() {
+                this.x += this.vx;
+                this.y += this.vy;
+
+                if (this.x < 0 || this.x > canvas.width) this.vx *= -1;
+                if (this.y < 0 || this.y > canvas.height) this.vy *= -1;
+
+                // Mouse interaction physics
+                if (mouse.x && mouse.y) {
+                    let dx = mouse.x - this.x;
+                    let dy = mouse.y - this.y;
+                    let dist = Math.sqrt(dx * dx + dy * dy);
+                    if (dist < mouse.radius) {
+                        const force = (mouse.radius - dist) / mouse.radius;
+                        this.x -= dx / dist * force * 1.5;
+                        this.y -= dy / dist * force * 1.5;
+                    }
+                }
+            }
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                ctx.fillStyle = "rgba(37, 99, 235, 0.6)"; // Tech Blue
+                ctx.fill();
+            }
+        }
+
+        function initParticles() {
+            particles = [];
+            const count = Math.floor((canvas.width * canvas.height) / 6000);
+            for (let i = 0; i < count; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            // Render Connections
+            for (let i = 0; i < particles.length; i++) {
+                particles[i].update();
+                particles[i].draw();
+
+                for (let j = i + 1; j < particles.length; j++) {
+                    let dx = particles[i].x - particles[j].x;
+                    let dy = particles[i].y - particles[j].y;
+                    let dist = Math.sqrt(dx * dx + dy * dy);
+
+                    if (dist < 75) {
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        const opacity = (75 - dist) / 75 * 0.15;
+                        ctx.strokeStyle = `rgba(124, 58, 237, ${opacity})`; // Premium Purple Lines
+                        ctx.lineWidth = 0.8;
+                        ctx.stroke();
+                    }
+                }
+            }
+            requestAnimationFrame(animateParticles);
+        }
+
+        // Canvas Interactivity listeners
+        canvas.addEventListener("mousemove", (e) => {
+            const rect = canvas.getBoundingClientRect();
+            mouse.x = e.clientX - rect.left;
+            mouse.y = e.clientY - rect.top;
+        });
+        canvas.addEventListener("mouseleave", () => {
+            mouse.x = null;
+            mouse.y = null;
+        });
+
+        // Testimonials Glass Carousel Slider Logic
+        const slider = document.getElementById("testimonial-slider");
+        const prevBtn = document.getElementById("carousel-prev");
+        const nextBtn = document.getElementById("carousel-next");
+        let currentSlide = 0;
+        const slideCount = 3;
+
+        function updateSlider() {
+            slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+        }
+
+        nextBtn.addEventListener("click", () => {
+            currentSlide = (currentSlide + 1) % slideCount;
+            updateSlider();
+        });
+
+        prevBtn.addEventListener("click", () => {
+            currentSlide = (currentSlide - 1 + slideCount) % slideCount;
+            updateSlider();
+        });
+
+        // Responsive Mobile Menu Drawer Toggle
+        const menuBtn = document.getElementById("mobile-menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+
+        // Hide mobile menu on clicking links
+        document.querySelectorAll(".mobile-nav-link").forEach(link => {
+            link.addEventListener("click", () => {
+                mobileMenu.classList.add("hidden");
+            });
+        });
+
+        // Sticky Nav & Scroll to Top Dynamics
+        const navbar = document.getElementById("navbar");
+        const backToTopBtn = document.getElementById("back-to-top");
+
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add("py-3");
+                navbar.querySelector("nav").classList.add("shadow-xl", "border-slate-200/90", "bg-white/90");
+            } else {
+                navbar.classList.remove("py-3");
+                navbar.querySelector("nav").classList.remove("shadow-xl", "border-slate-200/90", "bg-white/90");
+            }
+
+            if (window.scrollY > 500) {
+                backToTopBtn.classList.remove("translate-y-20", "opacity-0");
+                backToTopBtn.classList.add("translate-y-0", "opacity-100");
+            } else {
+                backToTopBtn.classList.add("translate-y-20", "opacity-0");
+                backToTopBtn.classList.remove("translate-y-0", "opacity-100");
+            }
+        });
+
+        backToTopBtn.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+        // Reveal elements smoothly on scroll
+        const revealElements = document.querySelectorAll(".reveal");
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("active");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Animated Statistics Counters Logic
+        const counterElements = document.querySelectorAll(".counter");
+        const counterObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const el = entry.target;
+                    const target = parseInt(el.getAttribute("data-target"));
+                    let current = 0;
+                    const duration = 1500;
+                    const stepTime = Math.max(Math.floor(duration / target), 15);
+                    
+                    const timer = setInterval(() => {
+                        current += Math.ceil(target / 30);
+                        if (current >= target) {
+                            el.textContent = target;
+                            clearInterval(timer);
+                        } else {
+                            el.textContent = current;
+                        }
+                    }, stepTime);
+                    
+                    observer.unobserve(el);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        counterElements.forEach(el => counterObserver.observe(el));
+
+        // Start animation loop when window loads
+        window.onload = function () {
+            type();
+            resizeCanvas();
+            initParticles();
+            animateParticles();
+        };
+
+        window.addEventListener("resize", () => {
+            resizeCanvas();
+            initParticles();
+        });
+    </script>
+</body>
+</html>
